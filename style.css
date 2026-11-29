@@ -1,0 +1,67 @@
+:root {
+  --agro-primary: #166534;
+  --agro-primary-dark: #14532d;
+  --agro-bg: #F8FAF5;
+  --agro-accent: #EAB308;
+  --agro-accent-dark: #CA8A04;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--agro-bg);
+  color: #1e293b;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Wajib: sembunyikan elemen .hidden */
+.hidden,
+#global-modal.hidden,
+#landing-page.hidden,
+#app-workspace.hidden,
+#mobile-drawer.hidden,
+.view-section.hidden {
+  display: none !important;
+}
+
+/* Cegah SVG membesar berlebihan */
+svg {
+  max-width: 100%;
+  max-height: 100%;
+  flex-shrink: 0;
+}
+
+.bg-agro-primary { background-color: #166534; }
+.bg-agro-primary-dark { background-color: #14532d; }
+.text-agro-primary { color: #166534; }
+.border-agro-primary { border-color: #166534; }
+.bg-agro-cream { background-color: #F8FAF5; }
+.bg-agro-gold { background-color: #EAB308; }
+.text-agro-gold { color: #EAB308; }
+.hover-bg-agro-gold:hover { background-color: #ca8a04; }
+
+/* Custom scrollbar ringan */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #eef2e6; }
+::-webkit-scrollbar-thumb { background: #86efac; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #166534; }
+
+/* Animasi transisi tampilan */
+.view-section {
+  animation: fadeSlideIn 0.25s ease-out;
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Pola geometris halus untuk hero */
+.agro-grid-pattern {
+  background-image: radial-gradient(rgba(234, 179, 8, 0.22) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
